@@ -1,4 +1,4 @@
-````markdown
+
 # 🤖 AI Chat with Documents (RAG System)
 
 An interactive AI application that allows you to chat with your PDF documents. Built with a clean, modular architecture, this project uses **Streamlit** for the frontend UI and a custom **Retrieval-Augmented Generation (RAG)** engine on the backend to provide accurate, context-aware answers.
@@ -50,7 +50,7 @@ An interactive AI application that allows you to chat with your PDF documents. B
    git clone https://github.com/naziwoprc/AI-Chat-with-Documents-RAG-.git
    cd AI-Chat-with-Documents-RAG-
    ```
-````
+
 
 2. **Create and activate a virtual environment:**
 
