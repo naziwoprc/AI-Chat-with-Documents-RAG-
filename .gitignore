@@ -1,0 +1,12 @@
+# Ignore the folder holding the 140 packages
+venv/
+.venv/
+env/
+test.py
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# PROTECT YOUR API KEY!
+.env
