@@ -10,3 +10,6 @@ __pycache__/
 
 # PROTECT YOUR API KEY!
 .env
+chroma_db/
+test.py
+testHash.py
